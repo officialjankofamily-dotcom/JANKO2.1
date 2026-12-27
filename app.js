@@ -350,7 +350,7 @@ function orderText() {
 }
 
 // A username link can open with the order already typed. A group invite link cannot.
-const telegramUser = /^https:\/\/t\.me\/[A-Za-z]\w+\/?$/.test(SHOP.telegram);
+const telegramUser = /^https://t.me/Driftyeon/.test(SHOP.telegram);
 const START_HINT = !SHOP.telegram ? "Copy your order, then paste it to us in chat."
   : telegramUser ? "Telegram opens with your order typed in. Press send there."
   : "This copies your order and opens Telegram. Paste it in the chat and send.";
